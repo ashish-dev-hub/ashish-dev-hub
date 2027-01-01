@@ -1,4 +1,3 @@
-
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Ashish Kumar Nishad Banner" />
   <br/><br/>
@@ -7,17 +6,11 @@
   <img src="./assets/typing.svg" alt="Ashish Kumar Nishad - Roles &amp; Achievements" />
   <br/><br/>
   <p align="center">
-    <a href="https://drive.google.com/file/d/1Hhms9YV5cticeZu6g8iXXnWLRMmKf7-g/view" target="_blank">
-      <img src="https://img.shields.io/badge/RESUME-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" />
-    </a>
+    <a href="https://drive.google.com/file/d/1Hhms9YV5cticeZu6g8iXXnWLRMmKf7-g/view" target="_blank"><img src="https://img.shields.io/badge/RESUME-4CAF50?style=for-the-badge&logo=googledrive&logoColor=white" alt="Resume" /></a>
     &nbsp;
-    <a href="https://www.linkedin.com/in/ashish-kumar-nishad-705278361" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
+    <a href="https://www.linkedin.com/in/ashish-kumar-nishad-705278361" target="_blank"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     &nbsp;
-    <a href="https://leetcode.com/u/ashish-dev-hub" target="_blank">
-      <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-    </a>
+    <a href="https://newportfolio-six-chi.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   </p>
 
 </div>
